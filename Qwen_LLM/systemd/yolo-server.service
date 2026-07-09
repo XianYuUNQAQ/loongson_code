@@ -1,0 +1,14 @@
+[Unit]
+Description=YOLOv8n Detection Server for ElderGuard
+After=network.target
+
+[Service]
+Type=simple
+User=loongson
+ExecStart=/usr/bin/python3 /home/loongson/yolo_server.py
+Restart=always
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

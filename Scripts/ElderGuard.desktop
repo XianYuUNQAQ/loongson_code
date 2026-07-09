@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=ElderGuard 一键启动
+Name[zh_CN]=守护系统一键启动
+Comment=启动QT+YOLO+手机网页+llama大模型
+Comment[zh_CN]=一键启动所有守护系统模块
+Exec=/home/loongson/Desktop/ElderGuard/start_all.sh
+Icon=preferences-system
+Terminal=true
+Type=Application
+Categories=Utility;
+StartupNotify=true
+

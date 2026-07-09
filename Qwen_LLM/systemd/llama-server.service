@@ -1,0 +1,18 @@
+[Unit]
+Description=llama-server (Qwen2.5-0.5B on Loongson 2K3000)
+After=network.target mariadb.service
+Wants=mariadb.service
+
+[Service]
+Type=simple
+User=loongson
+Group=loongson
+ExecStart=/home/loongson/qwen-loongson-deploy/bin/llama-server -m /home/loongson/qwen-loongson-deploy/models/qwen2.5-0.5b-instruct-q4_k_m.gguf -c 2048 -t 8 --port 8080 --host 0.0.0.0
+Restart=always
+RestartSec=5
+StandardOutput=append:/var/log/llama-server.log
+StandardError=append:/var/log/llama-server.log
+LimitNOFILE=65536
+
+[Install]
+WantedBy=multi-user.target

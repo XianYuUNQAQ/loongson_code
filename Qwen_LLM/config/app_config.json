@@ -1,0 +1,22 @@
+{
+    "llm_server": {
+        "host": "127.0.0.1",
+        "port": 8080,
+        "api_base": "http://127.0.0.1:8080/v1",
+        "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+        "temperature": 0.7,
+        "top_p": 0.8,
+        "max_tokens": 1024,
+        "stream": true,
+        "timeout_ms": 30000
+    },
+    "mysql": {
+        "host": "127.0.0.1",
+        "port": 3306,
+        "database": "business_db",
+        "username": "qt_app",
+        "password": "QtApp@2025",
+        "connection_pool_size": 3
+    },
+    "system_prompt": "你是一个数据分析助手。用户会提供数据库查询结果和问题，请基于数据给出准确、简洁的分析。回答使用中文。如果数据不足以回答，请说明原因。"
+}

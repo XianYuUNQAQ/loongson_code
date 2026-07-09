@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large binary files
+*.exe
+*.dll
+*.so.*
+*.a
+*.o
+*.obj
+
+# Model files (too large)
+*.pt
+*.onnx
+*.weights
+*.pb
+*.h5
+
+# Logs
+*.log
+/tmp/
+
+# Environment/Config
+.env
+.env.local
+
+# Qt
+moc_*
+ui_*.h
+*.pro.user
+
+# Arduino
+*.elf
+*.hex
